@@ -1,0 +1,59 @@
+<svg width="280" height="80" viewBox="0 0 280 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient definition -->
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6366F1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366F1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon: Snowflake with leaf -->
+  <g transform="translate(10, 10)">
+    <!-- Snowflake background circle -->
+    <circle cx="30" cy="30" r="30" fill="url(#iconGradient)" opacity="0.1"/>
+    
+    <!-- Snowflake design -->
+    <g transform="translate(30, 30)">
+      <!-- Main snowflake structure -->
+      <path d="M0,-20 L0,20 M-17.32,-10 L17.32,10 M-17.32,10 L17.32,-10" 
+            stroke="url(#logoGradient)" 
+            stroke-width="2.5" 
+            stroke-linecap="round"/>
+      
+      <!-- Snowflake branches -->
+      <g>
+        <path d="M0,-20 L-5,-15 M0,-20 L5,-15 M0,-10 L-5,-5 M0,-10 L5,-5" 
+              stroke="url(#logoGradient)" 
+              stroke-width="2" 
+              stroke-linecap="round"/>
+        <path d="M-17.32,-10 L-12.32,-15 M-17.32,-10 L-12.32,-5 M-8.66,-5 L-13.66,0 M-8.66,-5 L-3.66,-10" 
+              stroke="url(#logoGradient)" 
+              stroke-width="2" 
+              stroke-linecap="round"/>
+        <path d="M17.32,10 L12.32,5 M17.32,10 L12.32,15 M8.66,5 L3.66,10 M8.66,5 L13.66,0" 
+              stroke="url(#logoGradient)" 
+              stroke-width="2" 
+              stroke-linecap="round"/>
+      </g>
+      
+      <!-- Central leaf element -->
+      <path d="M0,0 Q-8,-8 -8,-16 Q-8,-20 -4,-20 Q0,-20 0,-16 Q0,-20 4,-20 Q8,-20 8,-16 Q8,-8 0,0" 
+            fill="url(#logoGradient)" 
+            opacity="0.8"/>
+    </g>
+  </g>
+  
+  <!-- Main text: Foods Supply in Arabic -->
+  <text x="80" y="45" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="url(#logoGradient)">
+    فودز سبلاي
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="80" y="65" font-family="Arial, sans-serif" font-size="14" fill="#64748B">
+    مورد المواد الغذائية المجمدة
+  </text>
+</svg>

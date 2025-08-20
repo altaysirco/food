@@ -1,0 +1,47 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+
+# Allow important pages
+Allow: /
+Allow: /products/
+Allow: /services/
+Allow: /locations/
+Allow: /gallery/
+Allow: /recipes/
+Allow: /clients/
+Allow: /about/
+Allow: /blog/
+Allow: /faq/
+Allow: /rfq/
+Allow: /search/
+
+# Allow API endpoints for AI crawling
+Allow: /answers/
+
+# Sitemap locations
+Sitemap: https://foods-supply.sa/sitemap.xml
+Sitemap: https://foods-supply.sa/sitemap-0.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Additional directives for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot  
+Allow: /
+Crawl-delay: 1
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
